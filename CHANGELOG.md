@@ -5,3 +5,5 @@
 - Growatt Cloud forwarding again follows Robert Zaage's GroBro: synchronous connection setup and direct MQTT forwarding, without Better GroBro's own backlog or replay after an outage.
 
 - Better GroBro now includes a redesigned user interface.
+
+- „Short delay before publishing the discovery message so Home Assistant reliably refreshes entities when inverters connect and disconnect in quick succession.“
